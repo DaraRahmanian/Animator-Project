@@ -1,0 +1,8 @@
+Starry night-sky canvas: deep navy fading to near-black, a soft moon, dense
+twinkling stars, occasional shooting stars, and a plane that flies across every
+so often with nav lights and a blinking strobe. Background fireworks launch
+every few seconds, burst into streaking lines, fade, and launch again.
+
+While a drawing is revealed, a white full-figure trace starts about 1–2 seconds
+behind it, then blue starts while white is still going, then white again, and
+so on. Each pass redraws the whole image in that color and clears when done.
